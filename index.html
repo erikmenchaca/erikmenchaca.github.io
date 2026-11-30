@@ -4,9 +4,17 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Erik Menchaca — human-centered computing student, accessibility advocate, and emerging product designer.">
+  <meta name="theme-color" content="#fff3df">
   <title>Erik Menchaca — Portfolio</title>
+  <link rel="canonical" href="https://www.erikmenchaca.com/">
   <link rel="icon" type="image/x-icon" href="assets/media/favicon.ico">
   <link rel="stylesheet" href="assets/css/styles.css">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Erik Menchaca — Portfolio">
+  <meta property="og:description" content="Human-centered computing student exploring accessibility, instructional technology, and thoughtful digital experiences.">
+  <meta property="og:url" content="https://www.erikmenchaca.com/">
+  <meta property="og:image" content="https://www.erikmenchaca.com/assets/media/erik_m.jpg">
+  <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -18,7 +26,7 @@
         <span>Erik Menchaca</span>
       </a>
 
-      <button class="menu-button" id="menuButton" type="button" aria-controls="navLinks" aria-expanded="false">
+      <button class="menu-button" id="menuButton" type="button" aria-label="Toggle navigation" aria-controls="navLinks" aria-expanded="false">
         <span></span><span></span>
         <span class="sr-only">Menu</span>
       </button>
@@ -34,6 +42,7 @@
 
   <main id="main">
     <section class="hero shell" id="top">
+      <div class="rain-layer" aria-hidden="true"></div>
       <div class="hero-copy">
         <p class="eyebrow"><span></span> Human-centered computing</p>
         <h1>Making technology<br><em>feel human.</em></h1>
@@ -47,7 +56,7 @@
       <figure class="portrait-frame">
         <div class="portrait-accent accent-coral" aria-hidden="true"></div>
         <div class="portrait-accent accent-sky" aria-hidden="true"></div>
-        <img src="assets/media/erik_m.jpg" alt="Erik Menchaca">
+        <img src="assets/media/erik_m.jpg" alt="Erik Menchaca" fetchpriority="high">
         <figcaption>
           <span>Based in</span>
           <strong>Rochester, NY</strong>
@@ -62,11 +71,19 @@
             <p class="section-number">01</p>
             <h2>Selected work</h2>
           </div>
-          <p>Academic research and web projects shaped by curiosity, usability, and inclusive design.</p>
+          <p>Coursework, academic research, and web projects shaped by curiosity, usability, and inclusive design.</p>
+        </div>
+
+        <div class="project-filters" role="group" aria-label="Filter projects">
+          <button class="project-filter" type="button" data-filter="all" aria-pressed="true">Everything <span aria-hidden="true">✦</span></button>
+          <button class="project-filter" type="button" data-filter="research" aria-pressed="false">Research</button>
+          <button class="project-filter" type="button" data-filter="web" aria-pressed="false">Web design</button>
+          <button class="project-filter" type="button" data-filter="writing" aria-pressed="false">Writing</button>
+          <p class="filter-status" id="filterStatus" aria-live="polite">Showing 5 projects</p>
         </div>
 
         <div class="work-grid">
-          <a class="project-card project-featured" href="projects/research_methods_ii/paper_website/index.html">
+          <a class="project-card project-featured" data-category="research" href="projects/research_methods_ii/paper_website/index.html">
             <div class="project-meta">
               <span>Research website</span>
               <span>2026</span>
@@ -83,7 +100,7 @@
             </div>
           </a>
 
-          <a class="project-card" href="projects/nais_160_midterm/index.html" target="_blank" rel="noopener">
+          <a class="project-card" data-category="web" href="projects/nais_160_midterm/index.html" target="_blank" rel="noopener">
             <div class="project-meta">
               <span>Web design</span>
               <span>2021</span>
@@ -100,7 +117,7 @@
             </div>
           </a>
 
-          <a class="project-card" href="projects/research_methods_i/Erik_PSYC-250-01-2251_LiteratureReview_Rissman.pdf" target="_blank" rel="noopener">
+          <a class="project-card" data-category="research writing" href="projects/research_methods_i/Erik_PSYC-250-01-2251_LiteratureReview_Rissman.pdf" target="_blank" rel="noopener">
             <div class="project-meta">
               <span>Literature review</span>
               <span>2025</span>
@@ -113,6 +130,40 @@
             <div class="project-copy">
               <h3>Research Methods I</h3>
               <p>Academic literature review and analysis</p>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </div>
+          </a>
+
+          <a class="project-card" data-category="writing" href="projects/writing_seminar_2225/Menchaca_UWRT150_Final.pdf" target="_blank" rel="noopener">
+            <div class="project-meta">
+              <span>Writing seminar</span>
+              <span>Coursework</span>
+            </div>
+            <div class="project-art project-art-sky" aria-hidden="true">
+              <span class="paper-line line-one"></span>
+              <span class="paper-line line-two"></span>
+              <span class="paper-line line-three"></span>
+            </div>
+            <div class="project-copy">
+              <h3>Writing Seminar Final</h3>
+              <p>Final paper from Writing Seminar</p>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </div>
+          </a>
+
+          <a class="project-card" data-category="writing" href="projects/writing_seminar_2225/Menchaca_UWRT150_Spanish_Final.pdf" target="_blank" rel="noopener">
+            <div class="project-meta">
+              <span>Writing seminar</span>
+              <span>Spanish</span>
+            </div>
+            <div class="project-art project-art-coral" aria-hidden="true">
+              <span class="paper-line line-one"></span>
+              <span class="paper-line line-two"></span>
+              <span class="paper-line line-three"></span>
+            </div>
+            <div class="project-copy">
+              <h3>Writing Seminar Final · Spanish</h3>
+              <p>Spanish-language final paper</p>
               <span class="project-arrow" aria-hidden="true">↗</span>
             </div>
           </a>
@@ -201,6 +252,6 @@
     </div>
   </footer>
 
-  <script src="assets/js/script.js"></script>
+  <script type="module" src="/src/main.ts"></script>
 </body>
 </html>
