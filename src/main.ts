@@ -54,8 +54,6 @@ const courseNames = [
   "Cognitive Psychology",
   "Research Methods",
   "Statistics",
-  "Deaf Culture",
-  "American Sign Language",
 ] as const;
 
 const courseList = requireElement<HTMLElement>("#courseList");
